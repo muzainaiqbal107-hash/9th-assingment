@@ -1,0 +1,16 @@
+*{
+    color: white;
+}
+
+.main-container{
+    background-color: black;
+    width: 700px;
+    height: 400px;
+    padding: 50px;
+    margin-left:25%;
+    margin-top: 130px;
+}
+
+.inner-div{
+    
+}
